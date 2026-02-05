@@ -1,0 +1,21 @@
+{
+  "name": "lightning",
+  "description": "Agent Lightning integration for APO (Automatic Prompt Optimization). Collect session traces, emit rewards, analyze patterns, and run APO training to improve prompts.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Claude Code User"
+  },
+  "homepage": "https://github.com/microsoft/agent-lightning",
+  "license": "MIT",
+  "keywords": [
+    "apo",
+    "automatic-prompt-optimization",
+    "tracing",
+    "training",
+    "agent-lightning",
+    "rewards"
+  ],
+  "engines": {
+    "claude-code": ">=1.0.33"
+  }
+}

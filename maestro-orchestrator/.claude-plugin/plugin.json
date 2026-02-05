@@ -1,0 +1,25 @@
+{
+  "name": "maestro-orchestrator",
+  "description": "Multi-LLM orchestration with measured coordination using Maestro MCP. Implements 5-stage workflow (Analyze->Hypothesize->Implement->Debug->Improve) with ensemble generation and consensus voting.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Claude Code User"
+  },
+  "homepage": "https://github.com/anthropics/claude-code",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/anthropics/claude-code"
+  },
+  "license": "MIT",
+  "keywords": [
+    "maestro",
+    "multi-llm",
+    "ensemble",
+    "orchestration",
+    "consensus",
+    "workflow"
+  ],
+  "engines": {
+    "claude-code": ">=1.0.33"
+  }
+}
